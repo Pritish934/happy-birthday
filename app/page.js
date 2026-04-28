@@ -12,7 +12,7 @@ const PHOTOS = [
   },
   {
     id: 4,
-    caption: "Laughing until we couldn't breathe 😂",
+    caption: "Laughing until we couldn't breathe ",
     src: "/her4.jpeg",
   },
   {
@@ -37,7 +37,7 @@ const PHOTOS = [
 ];
 
 const REASONS = [
-  { emoji: "😂", text: "Your smile is the best thing in the entire universe" },
+  { emoji: "😗", text: "Your smile is the best thing in the entire universe" },
   { emoji: "🌟", text: "You make everyone around you shine brighter" },
   { emoji: "💪", text: "Your strength inspires me every single day" },
   { emoji: "🎨", text: "The way you see beauty in everything around you" },
