@@ -34,7 +34,6 @@ const PHOTOS = [
     caption: "Your laugh is my favourite sound 🎵",
     src: "/her11.jpeg",
   },
-  { id: 12, caption: "Growing together, every single day 🌱", src: null },
 ];
 
 const REASONS = [
